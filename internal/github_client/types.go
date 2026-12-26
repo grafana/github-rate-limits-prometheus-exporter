@@ -1,7 +1,7 @@
 package github_client
 
 import (
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 )
 
 type AppConfig struct {
